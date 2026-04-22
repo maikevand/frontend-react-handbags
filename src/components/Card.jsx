@@ -1,6 +1,6 @@
-import './ProductCard.css'
+import './Card.css'
 
-function ProductCard(props) {
+function Card(props) {
     return (
         <article>
             <span>{props.lable}</span>
@@ -10,6 +10,6 @@ function ProductCard(props) {
         </article>
     )
 }
-export default ProductCard;
+export default Card;
 
 
