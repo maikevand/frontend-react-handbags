@@ -1,14 +1,13 @@
-import './Card.css'
-
-function Card(props) {
+function Card({label, productImage, imageAltText, productName, productPrice}) {
     return (
         <article>
-            <span>{props.lable}</span>
-            <img src={props.productImage} alt={props.imageAltText} />
-            <p>{props.productName}</p>
-            <h4>{props.productPrice}</h4>
+            <span>{label}</span>
+            <img src={productImage} alt={imageAltText}/>
+            <p>{productName}</p>
+            <h4>{productPrice}</h4>
         </article>
     )
 }
+
 export default Card;
 

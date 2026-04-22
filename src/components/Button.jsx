@@ -1,15 +1,13 @@
-import './Button.css'
-
-function Button(props) {
+function Button({type, onClick, handleClick, disabled, buttonText}) {
     function handleClick(text) {
         console.log(text);
     }
 
     return (
-        <button type="button" onClick={() => handleClick(props.buttonText)}
-                disabled={props.disabled}
+        <button type="button" onClick={() => handleClick(buttonText)}
+                disabled={disabled}
         >
-            {props.buttonText}
+            {buttonText}
         </button>
     )
 }

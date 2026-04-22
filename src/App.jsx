@@ -24,51 +24,57 @@ function App() {
                     buttonText={"pre-orders"} disabled
                 />
             </nav>
-        <main>
+            <main>
                 <Card
-                    lable={"Best seller"}
+                    label={"Best seller"}
                     productImage={bag1}
                     imageAltText="The handy bag"
                     productName="The handy bag"
                     productPrice="€400,-"
                 />
-            <Card
-                lable={"Best seller"}
-                productImage={bag2}
-                imageAltText="The stylish bag"
-                productName="The stylish bag"
-                productPrice="€250,-"
-            />
-            <Card
-                lable={"New Collection"}
-                productImage={bag3}
-                imageAltText="The simple bag"
-                productName="The simple bag"
-                productPrice="€300,-"
-            />
-            <Card
-                lable={"New Collection"}
-                productImage={bag4}
-                imageAltText="The trendy bag"
-                productName="The trendy bag"
-                productPrice="€150,-"
-            />
-        </main>
+                <Card
+                    label={"Best seller"}
+                    productImage={bag2}
+                    imageAltText="The stylish bag"
+                    productName="The stylish bag"
+                    productPrice="€250,-"
+                />
+                <Card
+                    label={"New Collection"}
+                    productImage={bag3}
+                    imageAltText="The simple bag"
+                    productName="The simple bag"
+                    productPrice="€300,-"
+                />
+                <Card
+                    label={"New Collection"}
+                    productImage={bag4}
+                    imageAltText="The trendy bag"
+                    productName="The trendy bag"
+                    productPrice="€150,-"
+                />
+            </main>
             <footer>
-<Tile>
-    <h2>THE BRAND</h2>
-    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis ea ex impedit inventore iusto mollitia, nemo, nesciunt perferendis quaerat quia quisquam similique sint veritatis. Autem beatae ducimus explicabo repellat voluptas.</p>
-    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. A accusamus, amet aperiam autem corporis delectus dolores esse et fugit in, ipsam necessitatibus nulla obcaecati odio quis quod repellendus tempora tenetur.</p>
-</Tile>
-<Tile>
-    <img src={brandImage} alt="Merklogo"/>
-</Tile>
+                <Tile>
+                    <h2>THE BRAND</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis ea ex impedit inventore iusto
+                        mollitia, nemo, nesciunt perferendis quaerat quia quisquam similique sint veritatis. Autem
+                        beatae ducimus explicabo repellat voluptas.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. A accusamus, amet aperiam autem
+                        corporis delectus dolores esse et fugit in, ipsam necessitatibus nulla obcaecati odio quis quod
+                        repellendus tempora tenetur.</p>
+                </Tile>
+                <Tile>
+                    <img src={brandImage} alt="Merklogo"/>
+                </Tile>
                 <Tile>
                     <img src={ourStory} alt="Vrouwen in omhelzing"/>
                 </Tile>
                 <Tile>
                     <h2>OUR STORY</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque eveniet modi molestiae nulla quas repudiandae tempora veritatis voluptas? Aliquid cum eum laboriosam magni maiores modi pariatur, sed sit vitae voluptates?</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque eveniet modi molestiae nulla
+                        quas repudiandae tempora veritatis voluptas? Aliquid cum eum laboriosam magni maiores modi
+                        pariatur, sed sit vitae voluptates?</p>
                 </Tile>
             </footer>
         </>

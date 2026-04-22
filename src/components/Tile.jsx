@@ -1,9 +1,7 @@
-import './Tile.css'
-
-function Tile(props) {
+function Tile({children}) {
     return (
         <section>
-            {props.children}
+            {children}
         </section>
     );
 }
