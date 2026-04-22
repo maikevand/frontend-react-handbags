@@ -6,7 +6,7 @@ function Button(props) {
     }
 
     return (
-        <button onClick={() => handleClick(props.buttonText)}
+        <button type="button" onClick={() => handleClick(props.buttonText)}
                 disabled={props.disabled}
         >
             {props.buttonText}
